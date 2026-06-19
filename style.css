@@ -1,0 +1,289 @@
+body {
+    font-family: 'Comic Sans MS', 'Chalkboard SE', 'Marker Felt', cursive, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ffffff;
+    background-color: #0a0a0a;
+    margin: 0;
+    padding: 20px;
+    text-shadow: 0 0 10px rgba(100, 200, 255, 0.3);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #111111;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.8), inset 0 0 50px rgba(50, 50, 80, 0.1);
+    border: 3px solid rgba(100, 200, 255, 0.15);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #6a4b8a;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(138, 43, 226, 0.2);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #d4b8ff;
+    font-weight: bold;
+    font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+    font-size: 20px;
+    text-shadow: 0 0 15px rgba(180, 130, 255, 0.5);
+    transition: 0.3s;
+    padding: 4px 8px;
+    white-space: nowrap;
+}
+
+nav a.active {
+    border-bottom: 2px solid #FF00FF;
+    color: #FF00FF;
+}
+
+nav a:hover {
+    color: #f0e0ff;
+    text-shadow: 0 0 25px rgba(180, 130, 255, 0.9);
+    background: rgba(180, 130, 255, 0.05);
+    border-radius: 8px;
+}
+
+h1 {
+    color: #c9a8ff;
+    font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+    font-size: 2.2em;
+    text-shadow: 0 0 20px rgba(160, 100, 255, 0.6), 0 0 60px rgba(160, 100, 255, 0.2);
+    margin: 0;
+    word-break: break-word;
+}
+
+h2 {
+    color: #c9a8ff;
+    font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+    font-size: 1.3em;
+    border-left: 6px solid #8a4bca;
+    padding-left: 15px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(160, 100, 255, 0.5);
+    word-break: break-word;
+}
+
+h3 {
+    font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+    font-size: 1.1em;
+    color: #d4b8ff;
+    text-shadow: 0 0 15px rgba(160, 100, 255, 0.4);
+    word-break: break-word;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #e8f0ff;
+    text-shadow: 0 0 8px rgba(100, 200, 255, 0.2);
+    font-size: 18px;
+    word-wrap: break-word;
+}
+
+.cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background: #1a1a2e;
+    border: 3px solid #4a2a7a;
+    border-radius: 20px;
+    padding: 20px;
+    flex: 1 1 250px;
+    min-width: 200px;
+    max-width: 350px;
+    transition: 0.3s;
+    box-shadow: 0 0 20px rgba(100, 50, 200, 0.1);
+    color: #e8f0ff;
+    text-shadow: 0 0 8px rgba(100, 200, 255, 0.15);
+    word-wrap: break-word;
+}
+
+.card:hover {
+    background-color: #1e1e3a;
+    border-color: #8a4bca;
+    transform: scale(1.02) translateY(-4px);
+    box-shadow: 0 8px 30px rgba(138, 43, 226, 0.3), inset 0 0 30px rgba(138, 43, 226, 0.05);
+    text-shadow: 0 0 12px rgba(100, 200, 255, 0.3);
+}
+
+.card h3 {
+    font-size: 1em;
+    margin-top: 0;
+    word-break: break-word;
+}
+
+.card p {
+    font-size: 16px;
+    color: #d0e0ff;
+    text-shadow: 0 0 8px rgba(100, 200, 255, 0.15);
+}
+
+button, .button {
+    font-family: 'Comic Sans MS', 'Chalkboard SE', cursive, sans-serif;
+    font-size: 18px;
+    padding: 10px 20px;
+    background: #1a1a2e;
+    border: 3px solid #6a4b8a;
+    border-radius: 12px;
+    color: #d4b8ff;
+    text-shadow: 0 0 10px rgba(160, 100, 255, 0.3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover, .button:hover {
+    background: #2a1a4a;
+    border-color: #8a4bca;
+    box-shadow: 0 0 30px rgba(138, 43, 226, 0.3);
+}
+
+/* СТИЛИ ДЛЯ ФОРМЫ */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #C29AC7;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccdce8;
+    border-radius: 12px;
+    font-family: inherit;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.radio-group label,
+.checkbox-group label {
+    font-weight: normal;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+form button:hover {
+    background: #2a1a4a;
+    border-color: #8a4bca;
+    box-shadow: 0 0 30px rgba(138, 43, 226, 0.3);
+}
+
+footer {
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 2px solid #5E3C62;
+    text-align: center;
+    background-color: #0a0a0a;
+    color: #5E3C62;
+}
+
+footer a {
+    color: #5E3C62;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #5E3C62;
+    text-decoration: underline;
+}
+
+
+
+/* АДАПТАЦИЯ ДЛЯ МОБИЛЬНЫХ */
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .cards-grid {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .card {
+        flex: 1 1 auto;
+    }
+    
+    .radio-group,
+    .checkbox-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        padding: 15px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+    
+    p {
+        font-size: 14px;
+    }
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
